@@ -1,0 +1,17 @@
+1. Quelle est la différence entre un paramètre dynamique [id] et un paramètre de recherche ?
+
+Le paramètre dynamique [id] permet d'identifier une activité précise.
+Le paramètre de recherche permet de filtrer la liste des activités selon
+une catégorie ou leur disponibilité. Les deux paramètres peuvent être combinés.
+
+2. Pourquoi l'écran de détail n'est-il pas un quatrième onglet ?
+
+L'écran de détail est un écran secondaire qui affiche les informations
+d'une activité sélectionnée. Il fait partie de la navigation Stack,
+alors que les onglets représentent les sections principales de l'application.
+
+3. Pourquoi utiliser router.replace() ?
+
+router.replace() permet de remplacer l'écran actuel par un autre écran.
+Il est utile lorsqu'il n'existe pas d'historique de navigation ou lorsqu'on
+veut éviter de revenir vers une page invalide.
